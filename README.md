@@ -1,4 +1,7 @@
 # ActiveDirectoryJava
+
+> ab 16.01.2025 keine Änderungen mehr - aktueller Freeze-Zustand und keine weitere Bearbeitung
+
 Ein Active Directory Viewer in Java, welcher mittels JPro eine Intranetanwendung hostet, welche AD Anfragen verarbeiten kann.
 
 Beachte: 
