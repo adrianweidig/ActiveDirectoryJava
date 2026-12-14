@@ -1,0 +1,19 @@
+# Active Directory Viewer mit Java und JPro
+
+> Java-Projekt für Active-Directory-Abfragen im Intranet. Enthält eine JPro-Oberfläche, Gradle-Build, PlantUML-Diagramm und PDF-Dokumentation.
+
+A Java intranet viewer for Active Directory queries. The PDF and PlantUML diagram explain the project alongside the Gradle sources.
+
+Die Projektpflege ruht seit dem 16.01.2025.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/ActiveDirectoryJava/main/README.md)
+- [Projektdokumentation](https://raw.githubusercontent.com/adrianweidig/ActiveDirectoryJava/main/docs/Documentation.pdf)
+- [Entwurf in PlantUML](https://raw.githubusercontent.com/adrianweidig/ActiveDirectoryJava/main/Diagramm.puml)
+- [Java-Quellen](https://github.com/adrianweidig/ActiveDirectoryJava/tree/main/src/main/java)
+- [Gradle-Konfiguration](https://raw.githubusercontent.com/adrianweidig/ActiveDirectoryJava/main/build.gradle)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/ActiveDirectoryJava/main/LICENSE)
